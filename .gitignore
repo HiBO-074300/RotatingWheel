@@ -19,6 +19,9 @@ Host/__pycache__/
 # 临时备份
 Core_backup_20261121/
 
+# 仓库根目录上移后遗留的旧目录（IDE 关闭后可手动删除）
+RotatingWheel/
+
 # 未使用的 CMSIS DSP / 预编译库，减小仓库体积
 Drivers/CMSIS/DSP/
 Drivers/CMSIS/Lib/
