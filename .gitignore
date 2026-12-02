@@ -1,0 +1,28 @@
+# Keil / MDK 编译产物
+MDK-ARM/RotatingWheel/
+MDK-ARM/*.uvguix
+MDK-ARM/*.uvguix.*
+MDK-ARM/JLinkLog.txt
+MDK-ARM/JLinkSettings.ini
+MDK-ARM/*.lst
+MDK-ARM/*.map
+MDK-ARM/*.htm
+MDK-ARM/*.dep
+MDK-ARM/*.lnp
+MDK-ARM/*.sct
+MDK-ARM/*.build_log.htm
+
+# Python
+Host/__pycache__/
+*.pyc
+
+# 临时备份
+Core_backup_20261121/
+
+# 未使用的 CMSIS DSP / 预编译库，减小仓库体积
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/Lib/
+
+# 系统/编辑器临时文件
+Thumbs.db
+.DS_Store
